@@ -1,4 +1,3 @@
-# world-cities
 # World Cities Explorer
 
 A small interactive data exploration project built with Python and Streamlit. It contains a world cities dashboard and a separate California housing dashboard.
